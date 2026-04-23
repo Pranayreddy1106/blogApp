@@ -3,13 +3,13 @@
 // Inspired by apple.com — no gradients, no shadows, pure typography & spacing
 
 // ─── Layout ───────────────────────────────────────────
-export const pageBackground = "bg-white min-h-screen";
+export const pageBackground = "bg-gradient-to-br from-blue-50 via-purple-50 to-pink-50 min-h-screen";
 export const pageWrapper = "max-w-5xl mx-auto px-6 py-16";
 export const section = "mb-14";
 
-// ─── Cards ────────────────────────────────────────────
+// ─── Cards (Glassmorphic) ──────────────────────────────────────────
 export const cardClass =
-  "bg-[#f5f5f7] rounded-2xl p-7 hover:bg-[#ebebf0] transition-colors duration-200 cursor-pointer";
+  "bg-white/30 backdrop-blur-md backdrop-saturate-150 border border-white/40 rounded-2xl p-7 hover:bg-white/40 hover:border-white/60 transition-all duration-300 cursor-pointer shadow-sm";
 
 // ─── Typography ───────────────────────────────────────
 export const pageTitleClass = "text-5xl font-bold text-[#1d1d1f] tracking-tight leading-none mb-2";
@@ -26,15 +26,15 @@ export const secondaryBtn =
   "border border-[#d2d2d7] text-[#1d1d1f] font-medium px-5 py-2 rounded-full hover:bg-[#f5f5f7] transition-colors cursor-pointer text-sm";
 export const ghostBtn = "text-[#0066cc] font-medium hover:text-[#004499] transition-colors cursor-pointer text-sm";
 
-// ─── Forms ────────────────────────────────────────────
-export const formCard = "bg-[#f5f5f7] rounded-2xl p-10 max-w-4xl mx-auto";
+// ─── Forms (Glassmorphic) ────────────────────────────────────────────
+export const formCard = "bg-white/25 backdrop-blur-lg backdrop-saturate-150 border border-white/40 rounded-2xl p-10 max-w-4xl mx-auto shadow-lg";
 export const formTitle = "text-2xl font-bold text-[#1d1d1f] tracking-tight text-center mb-7";
 export const labelClass = "text-xs font-medium text-[#6e6e73] mb-1.5 block";
 export const inputClass =
-  "w-full bg-white border border-[#d2d2d7] rounded-xl px-4 py-2.5 text-[#1d1d1f] text-sm placeholder:text-[#a1a1a6] focus:outline-none focus:border-[#0066cc] focus:ring-2 focus:ring-[#0066cc]/10 transition";
+  "w-full bg-white/40 border border-white/50 rounded-xl px-4 py-2.5 text-[#1d1d1f] text-sm placeholder:text-[#a1a1a6] focus:outline-none focus:border-white/80 focus:ring-2 focus:ring-white/20 transition backdrop-blur-sm";
 export const formGroup = "mb-4";
 export const submitBtn =
-  "w-full bg-[#0066cc] text-white font-semibold py-2.5 rounded-full hover:bg-[#004499] transition-colors cursor-pointer mt-2 text-sm tracking-tight";
+  "w-full bg-gradient-to-r from-blue-500 to-purple-500 text-white font-semibold py-2.5 rounded-full hover:from-blue-600 hover:to-purple-600 transition-all cursor-pointer mt-2 text-sm tracking-tight shadow-md";
 
 // ─── Navbar ───────────────────────────────────────────
 export const navbarClass =
@@ -45,11 +45,10 @@ export const navLinksClass = "flex items-center gap-7";
 export const navLinkClass = "text-2xl text-[#6e6e73] hover:text-[#1d1d1f] transition-colors font-normal";
 export const navLinkActiveClass = "text-2xl text-[#0066cc] font-medium";
 
-// ─── Article / Blog ───────────────────────────────────
-//export const articleGrid        = "grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-px bg-[#e8e8ed] border border-[#e8e8ed] rounded-2xl overflow-hidden"
+// ─── Article / Blog (Glassmorphic) ───────────────────────────────────
 export const articleGrid = "grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6";
 export const articleCardClass =
-  "bg-[#f5f5f7] p-7 hover:bg-[#ebebf0] transition-colors duration-200 flex flex-col gap-2.5 cursor-pointer";
+  "bg-white/25 backdrop-blur-lg backdrop-saturate-150 border border-white/40 p-7 hover:bg-white/35 hover:border-white/60 transition-all duration-300 flex flex-col gap-2.5 cursor-pointer rounded-2xl shadow-md";
 export const articleTitle = "text-base font-semibold text-[#1d1d1f] leading-snug tracking-tight";
 export const articleExcerpt = "text-sm text-[#6e6e73] leading-relaxed";
 export const articleMeta = "text-xs text-[#a1a1a6]";

@@ -15,6 +15,8 @@ import { NavLink, useNavigate } from "react-router";
 import { useState } from "react";
 import axios from "axios";
 
+const API_BASE = import.meta.env.VITE_API_URL || "http://localhost:5000";
+
 function Register() {
   const {
     register,
@@ -48,7 +50,7 @@ function Register() {
       //start loading
       setLoading(true);
       //make HTTP POST req to create User in backend
-      let res = await axios.post("http://localhost:5000/auth/users", formData, {
+      let res = await axios.post(`${API_BASE}/auth/users`, formData, {
         withCredentials: true,
       });
 

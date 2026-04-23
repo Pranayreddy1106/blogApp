@@ -23,3 +23,5 @@ logs/
 
 # Dependencies (root level, if any)
 node_modules/
+
+.vercel

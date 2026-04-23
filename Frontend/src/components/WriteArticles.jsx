@@ -4,6 +4,8 @@ import axios from "axios";
 import { toast } from "react-hot-toast";
 import { useNavigate } from "react-router";
 
+const API_BASE = import.meta.env.VITE_API_URL || "http://localhost:5000";
+
 import {
   formCard,
   formTitle,
@@ -39,7 +41,7 @@ function WriteArticles() {
       setLoading(true);
       //make POST req to save new article
       let res = await axios.post(
-        "http://localhost:5000/author-api/article",
+        `${API_BASE}/author-api/article`,
         articleObj,
         { withCredentials: true },
       );
